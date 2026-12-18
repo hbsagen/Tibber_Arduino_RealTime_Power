@@ -2,8 +2,8 @@
 #include <WiFiEspUdp.h>
 #include <TM1637TinyDisplay.h>
 
-char ssid[] = "K40";                                     // your network SSID (name)
-char pass[] = "2eaee065047f63383b869ca7379bab26";        // your network password
+char ssid[] = "SSID";                                     // your network SSID (name)
+char pass[] = "password";        // your network password
 int status = WL_IDLE_STATUS;                             // the Wifi radio's status
 unsigned long nc;
 unsigned int localPort = 52522;                          // local port to listen on
